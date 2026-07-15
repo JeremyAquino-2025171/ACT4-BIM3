@@ -6,6 +6,7 @@ export interface Usuario {
   nombre: string;
   edad: number;
   correo: string;
+  contraseña: string;
   rol: Rol;
   estado: Estado;
 }
